@@ -1,0 +1,2 @@
+period,run_timestamp,total_items,matched_items,exception_items,recon_breaks,data_quality_items,exception_rate_pct,break_rate_pct,total_value_at_risk,control_alerts
+2026-03,2026-08-12T17:50:34,218,182,36,27,9,16.51,12.39,103908.34,1

@@ -1,0 +1,210 @@
+record_id,txn_date,counterparty,category,amount,reference,is_duplicate_ref,source
+BNK40174,2026-03-15,Vertex Office Solutions,Client Refunds,7956.23,TXN-2026-1175,0,bank
+BNK40064,2026-03-15,Vertex Office Solutions,Utilities & Facilities,15606.82,TXN-2026-1065,0,bank
+BNK49001,2026-03-09,Vertex Office Solutions,Office Supplies,1828.54,TXN-2026-9001,0,bank
+BNK40106,2026-03-22,Beacon Hill Marketing,Travel & Entertainment (T&E),5388.51,TXN-2026-1107,0,bank
+BNK40173,2026-03-19,Pinnacle Freight Systems,Office Supplies,2040.54,TXN-2026-1174,0,bank
+BNK40161,2026-03-07,Vertex Office Solutions,Utilities & Facilities,13535.15,TXN-2026-1162,0,bank
+BNK40155,2026-03-17,Ashford Catering Co.,Vendor Payments,33455.17,TXN-2026-1156,0,bank
+BNK40187,2026-03-16,Cascade IT Partners,Client Refunds,2548.93,TXN-2026-1188,0,bank
+BNK40004,2026-03-05,Crestwood Consulting Group,Travel & Entertainment (T&E),748.41,TXN-2026-1005,0,bank
+BNK40027,2026-03-01,EMP-10019,Payroll,5439.3,TXN-2026-1028,0,bank
+BNK40023,2026-03-15,Summit Business Services,Vendor Payments,33647.44,TXN-2026-1024,0,bank
+BNK40047,2026-03-24,EMP-10009,Payroll,3337.57,TXN-2026-1048,0,bank
+BNK40193,2026-03-05,Lakeshore Travel Partners,UNCATEGORISED,12555.25,TXN-2026-1194,0,bank
+BNK40055,2026-03-03,Ashford Catering Co.,UNCATEGORISED,13675.91,TXN-2026-1056,0,bank
+BNK40096,2026-03-13,Orion Data Systems,Vendor Payments,23483.04,TXN-2026-1097,0,bank
+BNK40073,2026-03-29,EMP-10008,Payroll,4977.77,TXN-2026-1074,0,bank
+BNK40061,2026-03-19,Vertex Office Solutions,Utilities & Facilities,777.8,TXN-2026-1062,0,bank
+BNK40146,2026-03-07,EMP-10007,Payroll,4731.65,TXN-2026-1147,0,bank
+BNK40057,2026-03-24,Beacon Hill Marketing,Travel & Entertainment (T&E),440.91,TXN-2026-1058,0,bank
+BNK40120,2026-03-08,Beacon Hill Marketing,Travel & Entertainment (T&E),3293.89,TXN-2026-1121,0,bank
+BNK40010,2026-03-21,EMP-10001,Payroll,5641.46,TXN-2026-1011,0,bank
+BNK40100,2026-03-18,Ashford Catering Co.,Travel & Entertainment (T&E),6645.26,TXN-2026-1101,0,bank
+BNK40160,2026-03-12,Summit Business Services,Client Refunds,7547.17,TXN-2026-1161,0,bank
+BNK40008,2026-03-01,Ashford Catering Co.,Office Supplies,1880.77,TXN-2026-1009,0,bank
+BNK40087,2026-03-21,Vertex Office Solutions,Client Refunds,7935.49,TXN-2026-1088,0,bank
+BNK40176,2026-03-30,Bluepoint Energy Corp,Utilities & Facilities,17401.0,TXN-2026-1177,0,bank
+BNK40033,2026-03-21,Ridgeline Realty Group,Office Supplies,628.65,TXN-2026-1034,0,bank
+BNK40105,2026-03-26,Coastal Express Couriers,Utilities & Facilities,1228.37,TXN-2026-1106,0,bank
+BNK40109,2026-03-31,Cascade IT Partners,Office Supplies,1672.41,TXN-2026-1110,0,bank
+BNK40024,2026-03-18,Orion Data Systems,Client Refunds,1943.57,TXN-2026-1025,0,bank
+BNK40134,2026-03-21,Summit Business Services,Client Refunds,7965.72,TXN-2026-1135,0,bank
+BNK40034,2026-03-20,Franklin & Cole Legal Services,Travel & Entertainment (T&E),3161.1,TXN-2026-1035,0,bank
+BNK40025,2026-03-24,EMP-10014,Payroll,9587.03,TXN-2026-1026,0,bank
+BNK40184,2026-03-29,Bluepoint Energy Corp,Vendor Payments,13818.18,TXN-2026-1185,0,bank
+BNK40148,2026-03-04,Beacon Hill Marketing,Client Refunds,5732.26,TXN-2026-1149,0,bank
+BNK40115,2026-03-18,Meridian Logistics Inc.,Utilities & Facilities,2645.62,TXN-2026-1116,0,bank
+BNK40128,2026-03-20,Harborview Facility Management,Office Supplies,646.3,TXN-2026-1129,0,bank
+BNK40032,2026-03-03,Harborview Facility Management,UNCATEGORISED,1929.63,TXN-2026-1033,0,bank
+BNK40140,2026-03-13,EMP-10001,Payroll,8412.34,TXN-2026-1141,0,bank
+BNK40136,2026-03-25,EMP-10004,Payroll,11486.34,TXN-2026-1137,0,bank
+BNK40038,2026-03-21,Harborview Facility Management,Client Refunds,9223.12,TXN-2026-1039,0,bank
+BNK40015,2026-03-04,Bluepoint Energy Corp,Utilities & Facilities,15753.85,TXN-2026-1016,0,bank
+BNK40051,2026-03-22,Orion Data Systems,Travel & Entertainment (T&E),5022.48,TXN-2026-1052,0,bank
+BNK40013,2026-03-09,Cascade IT Partners,Client Refunds,3171.88,TXN-2026-1014,0,bank
+BNK40147,2026-03-27,EMP-10010,UNCATEGORISED,4511.63,TXN-2026-1148,0,bank
+BNK40143,2026-03-22,Vertex Office Solutions,Office Supplies,2009.1,TXN-2026-1144,0,bank
+BNK40122,2026-03-11,Windmere Staffing Solutions,Office Supplies,314.16,TXN-2026-1123,0,bank
+BNK40162,2026-03-10,Meridian Logistics Inc.,Travel & Entertainment (T&E),3252.63,TXN-2026-1163,0,bank
+BNK40153,2026-03-14,EMP-10024,Payroll,6967.79,TXN-2026-1154,0,bank
+BNK40069-DUP,2026-03-22,EMP-10017,Payroll,8277.59,TXN-2026-1070,1,bank
+BNK40181,2026-03-30,Northgate Telecom,Office Supplies,723.46,TXN-2026-1182,0,bank
+BNK40196,2026-03-24,Franklin & Cole Legal Services,Travel & Entertainment (T&E),1002.64,TXN-2026-1197,0,bank
+BNK40098,2026-03-24,Pinnacle Freight Systems,Vendor Payments,36492.42,TXN-2026-1099,0,bank
+BNK40029,2026-03-28,Pinnacle Freight Systems,Utilities & Facilities,11376.13,TXN-2026-1030,0,bank
+BNK40074,2026-03-30,Beacon Hill Marketing,Office Supplies,800.58,TXN-2026-1075,0,bank
+BNK40084,2026-03-25,Cascade IT Partners,Vendor Payments,34990.86,TXN-2026-1085,0,bank
+BNK40088,2026-03-07,Franklin & Cole Legal Services,Client Refunds,2049.62,TXN-2026-1089,0,bank
+BNK40130,2026-03-21,Orion Data Systems,Utilities & Facilities,7999.9,TXN-2026-1131,0,bank
+BNK40110,2026-03-17,Coastal Express Couriers,Utilities & Facilities,10602.07,TXN-2026-1111,0,bank
+BNK40178,2026-03-20,Franklin & Cole Legal Services,Office Supplies,197.0,TXN-2026-1179,0,bank
+BNK40002-DUP,2026-03-26,EMP-10021,Payroll,7448.84,TXN-2026-1003,1,bank
+BNK40065,2026-03-25,Northgate Telecom,Office Supplies,1264.0,TXN-2026-1066,0,bank
+BNK40180,2026-03-17,Sterling Print & Supply Co.,Travel & Entertainment (T&E),2046.67,TXN-2026-1181,0,bank
+BNK40190,2026-03-04,Windmere Staffing Solutions,Client Refunds,607.87,TXN-2026-1191,0,bank
+BNK40060,2026-03-19,Bluepoint Energy Corp,Utilities & Facilities,860.13,TXN-2026-1061,0,bank
+BNK40007,2026-03-02,Cascade IT Partners,Vendor Payments,8677.07,TXN-2026-1008,0,bank
+BNK40035,2026-03-05,Summit Business Services,Office Supplies,2087.67,TXN-2026-1036,0,bank
+BNK40037,2026-03-08,Summit Business Services,Office Supplies,1757.41,TXN-2026-1038,0,bank
+BNK40119,2026-03-15,Bluepoint Energy Corp,Office Supplies,1028.23,TXN-2026-1120,0,bank
+BNK49002,2026-03-06,Coastal Express Couriers,Client Refunds,2392.42,TXN-2026-9002,0,bank
+BNK40157,2026-03-20,Ashford Catering Co.,Office Supplies,506.82,TXN-2026-1158,0,bank
+BNK40129,2026-03-17,Meridian Logistics Inc.,Client Refunds,8626.12,TXN-2026-1130,0,bank
+BNK40041,2026-03-02,Sterling Print & Supply Co.,Vendor Payments,21933.44,TXN-2026-1042,0,bank
+BNK40127,2026-03-16,Pinnacle Freight Systems,Office Supplies,305.43,TXN-2026-1128,0,bank
+BNK40089,2026-03-06,Franklin & Cole Legal Services,Travel & Entertainment (T&E),4898.15,TXN-2026-1090,0,bank
+BNK40131,2026-03-06,Coastal Express Couriers,Office Supplies,1319.35,TXN-2026-1132,0,bank
+BNK40171,2026-03-04,Sterling Print & Supply Co.,Vendor Payments,11489.65,TXN-2026-1172,0,bank
+BNK40123,2026-03-01,Beacon Hill Marketing,Office Supplies,2225.13,TXN-2026-1124,0,bank
+BNK40121,2026-03-14,Franklin & Cole Legal Services,Travel & Entertainment (T&E),6140.45,TXN-2026-1122,0,bank
+BNK40053,2026-03-16,Northgate Telecom,Vendor Payments,38305.24,TXN-2026-1054,0,bank
+BNK40141,2026-03-07,Ridgeline Realty Group,Vendor Payments,24301.39,TXN-2026-1142,0,bank
+BNK40001,2026-03-17,Harborview Facility Management,Utilities & Facilities,15905.32,TXN-2026-1002,0,bank
+BNK40046,2026-03-20,Harborview Facility Management,Office Supplies,233.49,TXN-2026-1047,0,bank
+BNK40067,2026-03-04,Franklin & Cole Legal Services,Client Refunds,4933.39,TXN-2026-1068,0,bank
+BNK40192,2026-03-17,Ridgeline Realty Group,Travel & Entertainment (T&E),1162.19,TXN-2026-1193,0,bank
+BNK40125,2026-03-05,EMP-10022,Payroll,5086.25,TXN-2026-1126,0,bank
+BNK40069,2026-03-22,EMP-10017,Payroll,8277.59,TXN-2026-1070,1,bank
+BNK40059,2026-03-28,Meridian Logistics Inc.,Vendor Payments,36127.71,TXN-2026-1060,0,bank
+BNK40011,2026-03-03,Sterling Print & Supply Co.,Client Refunds,4546.95,TXN-2026-1012,0,bank
+BNK40048,2026-03-15,Crestwood Consulting Group,Utilities & Facilities,5013.25,TXN-2026-1049,0,bank
+BNK40000,2026-03-28,Lakeshore Travel Partners,Utilities & Facilities,10619.93,TXN-2026-1001,0,bank
+BNK40107,2026-03-05,Orion Data Systems,Utilities & Facilities,18496.85,TXN-2026-1108,0,bank
+BNK40142,2026-03-04,Ashford Catering Co.,Travel & Entertainment (T&E),4834.86,TXN-2026-1143,0,bank
+BNK40052,2026-03-31,Crestwood Consulting Group,Office Supplies,388.41,TXN-2026-1053,0,bank
+BNK40137,2026-03-29,EMP-10024,Payroll,5186.58,TXN-2026-1138,0,bank
+BNK40199,2026-03-22,Harborview Facility Management,Office Supplies,1756.68,TXN-2026-1200,0,bank
+BNK40090,2026-03-23,Cascade IT Partners,Office Supplies,144.65,TXN-2026-1091,0,bank
+BNK40009,2026-03-19,Orion Data Systems,UNCATEGORISED,15679.45,TXN-2026-1010,0,bank
+BNK40164,2026-03-09,EMP-10022,Payroll,11040.81,TXN-2026-1165,0,bank
+BNK40068,2026-03-29,Northgate Telecom,Travel & Entertainment (T&E),220.25,TXN-2026-1069,0,bank
+BNK40114,2026-03-09,Harborview Facility Management,Office Supplies,1400.79,TXN-2026-1115,0,bank
+BNK40166,2026-03-06,Bluepoint Energy Corp,Office Supplies,1307.41,TXN-2026-1167,0,bank
+BNK40017,2026-03-07,EMP-10002,Payroll,10894.45,TXN-2026-1018,0,bank
+BNK40086,2026-03-15,Coastal Express Couriers,Vendor Payments,5336.18,TXN-2026-1087,0,bank
+BNK40042,2026-03-24,EMP-10009,Payroll,9048.01,TXN-2026-1043,0,bank
+BNK40103,2026-03-18,Sterling Print & Supply Co.,Travel & Entertainment (T&E),2949.53,TXN-2026-1104,0,bank
+BNK40111,2026-03-06,Coastal Express Couriers,Client Refunds,5180.54,TXN-2026-1112,0,bank
+BNK40044,2026-03-17,Vertex Office Solutions,Travel & Entertainment (T&E),1312.51,TXN-2026-1045,0,bank
+BNK40050,2026-03-03,EMP-10015,Payroll,6205.8,TXN-2026-1051,0,bank
+BNK40058,2026-03-12,Franklin & Cole Legal Services,Travel & Entertainment (T&E),710.19,TXN-2026-1059,0,bank
+BNK40113,2026-03-28,Coastal Express Couriers,Travel & Entertainment (T&E),1084.36,TXN-2026-1114,0,bank
+BNK40043,2026-03-27,Franklin & Cole Legal Services,Utilities & Facilities,16796.35,TXN-2026-1044,0,bank
+BNK40066,2026-03-03,Cascade IT Partners,Office Supplies,1185.44,TXN-2026-1067,0,bank
+BNK40097,2026-03-15,Harborview Facility Management,Travel & Entertainment (T&E),2317.64,TXN-2026-1098,0,bank
+BNK40062,2026-03-03,Sterling Print & Supply Co.,Vendor Payments,27161.49,TXN-2026-1063,0,bank
+BNK40028,2026-03-29,Summit Business Services,Travel & Entertainment (T&E),275.64,TXN-2026-1029,0,bank
+BNK40191,2026-03-04,Crestwood Consulting Group,Utilities & Facilities,4245.46,TXN-2026-1192,0,bank
+BNK40031,2026-03-25,Northgate Telecom,Vendor Payments,25965.21,TXN-2026-1032,0,bank
+BNK49000,2026-03-20,Crestwood Consulting Group,Vendor Payments,5066.62,TXN-2026-9000,0,bank
+BNK49004,2026-03-11,Franklin & Cole Legal Services,Travel & Entertainment (T&E),5101.82,TXN-2026-9004,0,bank
+BNK40104,2026-03-30,Vertex Office Solutions,Utilities & Facilities,1108.55,TXN-2026-1105,0,bank
+BNK40095,2026-03-15,EMP-10021,Payroll,6964.35,TXN-2026-1096,0,bank
+BNK40012,2026-03-18,Vertex Office Solutions,Utilities & Facilities,18422.88,TXN-2026-1013,0,bank
+BNK40018,2026-03-13,Bluepoint Energy Corp,Utilities & Facilities,18148.43,TXN-2026-1019,0,bank
+BNK40183,2026-03-06,Bluepoint Energy Corp,Client Refunds,4077.24,TXN-2026-1184,0,bank
+BNK40170,2026-03-02,Bluepoint Energy Corp,UNCATEGORISED,1841.45,TXN-2026-1171,0,bank
+BNK40003,2026-03-26,Lakeshore Travel Partners,Office Supplies,495.65,TXN-2026-1004,0,bank
+BNK40133,2026-03-19,Cascade IT Partners,Office Supplies,2064.83,TXN-2026-1134,0,bank
+BNK40080,2026-03-03,Sterling Print & Supply Co.,Travel & Entertainment (T&E),5660.18,TXN-2026-1081,0,bank
+BNK40026,2026-03-13,Windmere Staffing Solutions,Client Refunds,1247.8,TXN-2026-1027,0,bank
+BNK40070,2026-03-25,EMP-10022,Payroll,10717.49,TXN-2026-1071,0,bank
+BNK40195,2026-03-25,Beacon Hill Marketing,Travel & Entertainment (T&E),5095.43,TXN-2026-1196,0,bank
+BNK40085,2026-03-26,EMP-10021,Payroll,3589.62,TXN-2026-1086,0,bank
+BNK40165,2026-03-11,Bluepoint Energy Corp,Travel & Entertainment (T&E),1582.8,TXN-2026-1166,0,bank
+BNK40172,2026-03-18,Windmere Staffing Solutions,Travel & Entertainment (T&E),3741.94,TXN-2026-1173,0,bank
+BNK40016,2026-03-31,Meridian Logistics Inc.,Vendor Payments,1545.04,TXN-2026-1017,0,bank
+BNK40108,2026-03-23,Franklin & Cole Legal Services,Client Refunds,4380.78,TXN-2026-1109,0,bank
+BNK40150,2026-03-13,Orion Data Systems,Travel & Entertainment (T&E),3252.62,TXN-2026-1151,0,bank
+BNK40075,2026-03-16,EMP-10002,Payroll,6111.18,TXN-2026-1076,0,bank
+BNK40040,2026-03-03,Pinnacle Freight Systems,Office Supplies,1046.21,TXN-2026-1041,0,bank
+BNK40139,2026-03-18,Beacon Hill Marketing,Utilities & Facilities,14739.85,TXN-2026-1140,0,bank
+BNK40014,2026-03-10,Pinnacle Freight Systems,Office Supplies,129.62,TXN-2026-1015,0,bank
+BNK40167,2026-03-16,Pinnacle Freight Systems,Office Supplies,1562.9,TXN-2026-1168,0,bank
+BNK40197,2026-03-17,Orion Data Systems,Vendor Payments,37584.59,TXN-2026-1198,0,bank
+BNK40005,2026-03-13,Summit Business Services,Office Supplies,2317.53,TXN-2026-1006,0,bank
+BNK40188,2026-03-17,Lakeshore Travel Partners,Vendor Payments,4902.16,TXN-2026-1189,0,bank
+BNK40116,2026-03-13,Crestwood Consulting Group,Office Supplies,124.95,TXN-2026-1117,0,bank
+BNK40022,2026-03-08,EMP-10001,Payroll,9068.23,TXN-2026-1023,0,bank
+BNK40159,2026-03-05,Coastal Express Couriers,Utilities & Facilities,16648.16,TXN-2026-1160,0,bank
+BNK40045,2026-03-08,EMP-10021,Payroll,7178.19,TXN-2026-1046,0,bank
+BNK40156,2026-03-26,Bluepoint Energy Corp,Vendor Payments,35494.45,TXN-2026-1157,0,bank
+BNK40151,2026-03-14,Ridgeline Realty Group,Travel & Entertainment (T&E),1543.12,TXN-2026-1152,0,bank
+BNK40039,2026-03-31,Franklin & Cole Legal Services,Client Refunds,3877.87,TXN-2026-1040,0,bank
+BNK40138,2026-03-09,Windmere Staffing Solutions,Vendor Payments,16812.04,TXN-2026-1139,0,bank
+BNK40158,2026-03-09,Summit Business Services,Travel & Entertainment (T&E),6209.7,TXN-2026-1159,0,bank
+BNK40094,2026-03-14,Bluepoint Energy Corp,Vendor Payments,39226.65,TXN-2026-1095,0,bank
+BNK49006,2026-03-27,Harborview Facility Management,Office Supplies,1099.75,TXN-2026-9006,0,bank
+BNK40049,2026-03-10,EMP-10019,Payroll,6260.92,TXN-2026-1050,0,bank
+BNK40099,2026-03-08,EMP-10003,Payroll,10669.87,TXN-2026-1100,0,bank
+BNK40149,2026-03-15,Pinnacle Freight Systems,Client Refunds,871.22,TXN-2026-1150,0,bank
+BNK40101,2026-03-30,Meridian Logistics Inc.,UNCATEGORISED,4925.08,TXN-2026-1102,0,bank
+BNK40163,2026-03-21,Crestwood Consulting Group,Travel & Entertainment (T&E),6152.5,TXN-2026-1164,0,bank
+BNK40006,2026-03-01,Vertex Office Solutions,Office Supplies,2006.18,TXN-2026-1007,0,bank
+BNK40182,2026-03-01,Crestwood Consulting Group,Vendor Payments,32637.88,TXN-2026-1183,0,bank
+BNK40092,2026-03-20,Summit Business Services,Office Supplies,2392.53,TXN-2026-1093,0,bank
+BNK40021,2026-03-01,Pinnacle Freight Systems,Travel & Entertainment (T&E),6560.93,TXN-2026-1022,0,bank
+BNK40063,2026-03-24,Lakeshore Travel Partners,Utilities & Facilities,6509.68,TXN-2026-1064,0,bank
+BNK40132,2026-03-07,Coastal Express Couriers,Client Refunds,5246.71,TXN-2026-1133,0,bank
+BNK40102,2026-03-17,Lakeshore Travel Partners,Travel & Entertainment (T&E),695.85,TXN-2026-1103,0,bank
+BNK40186,2026-03-26,Windmere Staffing Solutions,Vendor Payments,38113.42,TXN-2026-1187,0,bank
+BNK40081,2026-03-02,Sterling Print & Supply Co.,Office Supplies,1647.12,TXN-2026-1082,0,bank
+BNK40117,2026-03-30,Pinnacle Freight Systems,Office Supplies,997.37,TXN-2026-1118,0,bank
+BNK40078,2026-03-27,EMP-10021,UNCATEGORISED,6636.07,TXN-2026-1079,0,bank
+BNK40135,2026-03-20,Harborview Facility Management,Travel & Entertainment (T&E),2241.25,TXN-2026-1136,0,bank
+BNK40179,2026-03-10,Northgate Telecom,Utilities & Facilities,10028.97,TXN-2026-1180,0,bank
+BNK40071,2026-03-16,Ashford Catering Co.,Utilities & Facilities,16623.66,TXN-2026-1072,0,bank
+BNK49003,2026-03-16,Franklin & Cole Legal Services,Travel & Entertainment (T&E),2501.53,TXN-2026-9003,0,bank
+BNK40152,2026-03-21,Harborview Facility Management,Vendor Payments,29697.39,TXN-2026-1153,0,bank
+BNK49005,2026-03-26,Pinnacle Freight Systems,Vendor Payments,19256.79,TXN-2026-9005,0,bank
+BNK40112,2026-03-10,Harborview Facility Management,Travel & Entertainment (T&E),4612.49,TXN-2026-1113,0,bank
+BNK40082,2026-03-12,Meridian Logistics Inc.,Office Supplies,783.13,TXN-2026-1083,0,bank
+BNK40030,2026-03-05,Sterling Print & Supply Co.,Vendor Payments,9624.96,TXN-2026-1031,0,bank
+BNK40093,2026-03-28,Cascade IT Partners,Utilities & Facilities,14775.59,TXN-2026-1094,0,bank
+BNK40189,2026-03-31,EMP-10020,Payroll,9978.58,TXN-2026-1190,0,bank
+BNK40168,2026-03-19,Pinnacle Freight Systems,Utilities & Facilities,1008.49,TXN-2026-1169,0,bank
+BNK40091,2026-03-25,Orion Data Systems,Travel & Entertainment (T&E),2445.9,TXN-2026-1092,0,bank
+BNK40056,2026-03-03,EMP-10018,Payroll,3824.68,TXN-2026-1057,0,bank
+BNK40036,2026-03-05,Cascade IT Partners,Client Refunds,3128.65,TXN-2026-1037,0,bank
+BNK40072,2026-03-22,Windmere Staffing Solutions,Utilities & Facilities,5085.73,TXN-2026-1073,0,bank
+BNK40083,2026-03-05,Harborview Facility Management,Client Refunds,4042.23,TXN-2026-1084,0,bank
+BNK40194,2026-03-09,Windmere Staffing Solutions,Office Supplies,1556.65,TXN-2026-1195,0,bank
+BNK40185,2026-03-19,Ashford Catering Co.,Vendor Payments,41537.86,TXN-2026-1186,0,bank
+BNK40126,2026-03-11,Cascade IT Partners,Travel & Entertainment (T&E),4960.58,TXN-2026-1127,0,bank
+BNK40077,2026-03-04,EMP-10009,Payroll,6940.39,TXN-2026-1078,0,bank
+BNK40177,2026-03-06,Coastal Express Couriers,Utilities & Facilities,15916.54,TXN-2026-1178,0,bank
+BNK40020,2026-03-09,Northgate Telecom,Client Refunds,3381.12,TXN-2026-1021,0,bank
+BNK40154,2026-03-13,Summit Business Services,Travel & Entertainment (T&E),6280.0,TXN-2026-1155,0,bank
+BNK40169,2026-03-08,Bluepoint Energy Corp,Client Refunds,2604.21,TXN-2026-1170,0,bank
+BNK40054,2026-03-01,Vertex Office Solutions,Vendor Payments,25473.04,TXN-2026-1055,0,bank
+BNK40079,2026-03-16,Lakeshore Travel Partners,Office Supplies,1632.82,TXN-2026-1080,0,bank
+BNK40019,2026-03-03,Harborview Facility Management,Utilities & Facilities,10735.73,TXN-2026-1020,0,bank
+BNK40002,2026-03-26,EMP-10021,Payroll,7448.84,TXN-2026-1003,1,bank
+BNK40198,2026-03-28,Sterling Print & Supply Co.,Office Supplies,900.49,TXN-2026-1199,0,bank
+BNK40076,2026-03-03,Sterling Print & Supply Co.,Client Refunds,9316.0,TXN-2026-1077,0,bank
+BNK40118,2026-03-03,Vertex Office Solutions,Utilities & Facilities,12968.66,TXN-2026-1119,0,bank
+BNK40175,2026-03-20,Crestwood Consulting Group,Office Supplies,1624.12,TXN-2026-1176,0,bank
+BNK40124,2026-03-25,Crestwood Consulting Group,UNCATEGORISED,9580.07,TXN-2026-1125,0,bank
+BNK40145,2026-03-17,Franklin & Cole Legal Services,Office Supplies,2177.94,TXN-2026-1146,0,bank
+BNK40144,2026-03-04,Coastal Express Couriers,Utilities & Facilities,1035.05,TXN-2026-1145,0,bank

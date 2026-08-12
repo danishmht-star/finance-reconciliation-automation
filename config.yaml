@@ -1,0 +1,79 @@
+# =====================================================================
+# Reconciliation configuration
+#
+# EVERYTHING that changes between months lives here. The code does not.
+# If next month's bank file renames a column or adds a date format, you
+# edit this file — you do not touch Python.
+#
+# This is the control point an auditor will ask to see.
+# =====================================================================
+
+# ---------- source file definitions ----------
+sources:
+  bank:
+    filename: bank_transactions.xlsx
+    sheet: 0
+    # map: source column name -> standard internal name
+    columns:
+      Txn_ID: record_id
+      Date: txn_date
+      Payee: counterparty
+      Category: category
+      Amount_USD: amount
+      Reference: reference
+    # date formats tried IN ORDER. Month-first vs day-first matters:
+    # 03/08/2026 is 8 March under %d/%m/%Y and 3 August under %m/%d/%Y.
+    # Never rely on automatic inference.
+    date_formats:
+      - "%Y-%m-%d"
+      - "%m/%d/%Y"
+    required_columns: [record_id, txn_date, amount, reference]
+
+  ledger:
+    filename: ledger_entries.xlsx
+    sheet: 0
+    columns:
+      Entry_ID: record_id
+      Date: txn_date
+      Vendor_Category: category
+      Amount_USD: amount
+      Reference: reference
+    date_formats:
+      - "%Y-%m-%d"
+      - "%d-%b-%Y"
+      - "%d/%m/%Y"      # added 2026-04: ledger export changed format
+    required_columns: [record_id, txn_date, amount, reference]
+    drop_columns: [Notes]
+
+# ---------- matching rules ----------
+matching:
+  key: reference
+  # normalisation applied to the key before joining
+  key_normalisation:
+    strip: true
+    uppercase: true
+    remove_internal_spaces: true
+  amount_tolerance: 0.01      # USD
+  date_tolerance_days: 0
+
+# ---------- exception handling ----------
+exceptions:
+  # value below which a break is not worth investigating
+  materiality_threshold: 100.00
+  missing_category_label: UNCATEGORISED
+  # duplicates are always flagged, never dropped. Not configurable by design.
+
+# ---------- control thresholds ----------
+# The pipeline warns when a month breaches these. This is the point of
+# running it monthly: a jump in exception rate signals an upstream problem.
+controls:
+  max_expected_exception_rate_pct: 15.0
+  max_variance_vs_prior_month_pct: 5.0
+  min_expected_records: 50
+
+# ---------- output ----------
+output:
+  currency: USD
+  write_excel: true
+  write_csv: true
+  append_to_history: true

@@ -1,0 +1,210 @@
+record_id,txn_date,category,amount,reference,counterparty,is_duplicate_ref,source
+GL50008,2026-03-01,Office Supplies,1880.77,TXN-2026-1009,,0,ledger
+GL50088,2026-03-07,Client Refunds,2049.62,TXN-2026-1089,,0,ledger
+GL50099,2026-03-08,Payroll,10669.87,TXN-2026-1100,,0,ledger
+GL50104,2026-03-30,Utilities & Facilities,1108.55,TXN-2026-1105,,0,ledger
+GL50030,2026-03-05,Vendor Payments,9624.96,TXN-2026-1031,,0,ledger
+GL50137,2026-03-29,Payroll,5186.58,TXN-2026-1138,,0,ledger
+GL50070,2026-03-25,Payroll,10717.49,TXN-2026-1071,,0,ledger
+GL59002,2026-03-11,Office Supplies,740.67,TXN-2026-9502,,0,ledger
+GL50151,2026-03-14,Travel & Entertainment (T&E),1543.12,TXN-2026-1152,,0,ledger
+GL50192,2026-03-17,Travel & Entertainment (T&E),1174.69,TXN-2026-1193,,0,ledger
+GL50005,2026-03-13,Office Supplies,2317.53,TXN-2026-1006,,0,ledger
+GL50199,2026-03-22,Office Supplies,1756.68,TXN-2026-1200,,0,ledger
+GL50058,2026-03-12,Travel & Entertainment (T&E),710.19,TXN-2026-1059,,0,ledger
+GL50127,2026-03-16,Office Supplies,305.43,TXN-2026-1128,,0,ledger
+GL50076,2026-03-03,Client Refunds,9316.0,TXN-2026-1077,,0,ledger
+GL50007,2026-03-02,Vendor Payments,8677.07,TXN-2026-1008,,0,ledger
+GL50149,2026-03-15,Client Refunds,871.22,TXN-2026-1150,,0,ledger
+GL50130,2026-03-21,Utilities & Facilities,7999.9,TXN-2026-1131,,0,ledger
+GL50161,2026-03-07,Utilities & Facilities,13535.15,TXN-2026-1162,,0,ledger
+GL50184,2026-03-29,Vendor Payments,13818.18,TXN-2026-1185,,0,ledger
+GL50123,2026-03-01,Office Supplies,2225.13,TXN-2026-1124,,0,ledger
+GL50185,2026-03-19,Vendor Payments,41537.86,TXN-2026-1186,,0,ledger
+GL50066-DUP,2026-03-03,Office Supplies,1185.44,TXN-2026-1067,,1,ledger
+GL50084,2026-03-25,Vendor Payments,34990.86,TXN-2026-1085,,0,ledger
+GL50036,2026-03-05,Client Refunds,3128.65,TXN-2026-1037,,0,ledger
+GL50159,2026-03-05,Utilities & Facilities,16648.16,TXN-2026-1160,,0,ledger
+GL50198,2026-03-28,Office Supplies,900.49,TXN-2026-1199,,0,ledger
+GL50174,2026-03-15,Client Refunds,7956.23,TXN-2026-1175,,0,ledger
+GL50091,2026-03-25,Travel & Entertainment (T&E),2445.9,TXN-2026-1092,,0,ledger
+GL50034,2026-03-20,Travel & Entertainment (T&E),3161.1,TXN-2026-1035,,0,ledger
+GL50064,2026-03-15,Utilities & Facilities,15606.82,TXN-2026-1065,,0,ledger
+GL50089,2026-03-06,Travel & Entertainment (T&E),4898.15,TXN-2026-1090,,0,ledger
+GL50109,2026-03-31,Office Supplies,1672.41,TXN-2026-1110,,0,ledger
+GL50062,2026-03-03,Vendor Payments,27161.49,TXN-2026-1063,,0,ledger
+GL50056,2026-03-03,Payroll,3824.68,TXN-2026-1057,,0,ledger
+GL50010,2026-03-21,Payroll,5641.46,TXN-2026-1011,,0,ledger
+GL50073,2026-03-29,Payroll,4977.77,TXN-2026-1074,,0,ledger
+GL50191,2026-03-04,Utilities & Facilities,4245.46,TXN-2026-1192,,0,ledger
+GL50047,2026-03-24,Payroll,3337.57,TXN-2026-1048,,0,ledger
+GL50114,2026-03-09,Office Supplies,1400.79,TXN-2026-1115,,0,ledger
+GL50097,2026-03-15,Travel & Entertainment (T&E),2317.64,TXN-2026-1098,,0,ledger
+GL50087,2026-03-21,Client Refunds,7935.49,TXN-2026-1088,,0,ledger
+GL50165,2026-03-11,Travel & Entertainment (T&E),1582.8,TXN-2026-1166,,0,ledger
+GL50006,2026-03-01,Office Supplies,2006.18,TXN-2026-1007,,0,ledger
+GL50028,2026-03-29,Travel & Entertainment (T&E),275.64,TXN-2026-1029,,0,ledger
+GL50041,2026-03-02,Vendor Payments,21933.44,TXN-2026-1042,,0,ledger
+GL50144,2026-03-04,Utilities & Facilities,1035.05,TXN-2026-1145,,0,ledger
+GL50067,2026-03-04,Client Refunds,4933.39,TXN-2026-1068,,0,ledger
+GL50102,2026-03-17,Travel & Entertainment (T&E),695.85,TXN-2026-1103,,0,ledger
+GL50172,2026-03-18,Travel & Entertainment (T&E),3741.94,TXN-2026-1173,,0,ledger
+GL50110,2026-03-17,Utilities & Facilities,10602.07,TXN-2026-1111,,0,ledger
+GL59005,2026-03-15,Vendor Payments,36863.58,TXN-2026-9505,,0,ledger
+GL50195,2026-03-25,Travel & Entertainment (T&E),5095.43,TXN-2026-1196,,0,ledger
+GL50176,2026-03-30,Utilities & Facilities,17401.0,TXN-2026-1177,,0,ledger
+GL50131,2026-03-06,Office Supplies,1319.35,TXN-2026-1132,,0,ledger
+GL50168,2026-03-19,Utilities & Facilities,1008.49,TXN-2026-1169,,0,ledger
+GL50141,2026-03-07,Vendor Payments,24301.39,TXN-2026-1142,,0,ledger
+GL50140,2026-03-13,Payroll,8412.34,TXN-2026-1141,,0,ledger
+GL50148,2026-03-04,Client Refunds,5732.26,TXN-2026-1149,,0,ledger
+GL50044,2026-03-17,Travel & Entertainment (T&E),1312.51,TXN-2026-1045,,0,ledger
+GL59003,2026-03-27,Client Refunds,9033.59,TXN-2026-9503,,0,ledger
+GL50162,2026-03-10,Travel & Entertainment (T&E),3265.13,TXN-2026-1163,,0,ledger
+GL50046,2026-03-20,Office Supplies,233.49,TXN-2026-1047,,0,ledger
+GL50001,2026-03-17,Utilities & Facilities,15905.32,TXN-2026-1002,,0,ledger
+GL50083,2026-03-05,Client Refunds,4042.23,TXN-2026-1084,,0,ledger
+GL50101,2026-03-30,Travel & Entertainment (T&E),4925.08,TXN-2026-1102,,0,ledger
+GL50061,2026-03-19,Utilities & Facilities,822.8,TXN-2026-1062,,0,ledger
+GL50164,2026-03-09,Payroll,11040.81,TXN-2026-1165,,0,ledger
+GL50124,2026-03-25,Client Refunds,9580.07,TXN-2026-1125,,0,ledger
+GL50026,2026-03-13,Client Refunds,1247.8,TXN-2026-1027,,0,ledger
+GL50186,2026-03-26,Vendor Payments,38113.42,TXN-2026-1187,,0,ledger
+GL50065,2026-03-25,Office Supplies,1264.0,TXN-2026-1066,,0,ledger
+GL50054,2026-03-01,Vendor Payments,25473.04,TXN-2026-1055,,0,ledger
+GL50120,2026-03-08,Travel & Entertainment (T&E),3293.89,TXN-2026-1121,,0,ledger
+GL50160,2026-03-12,Client Refunds,7547.17,TXN-2026-1161,,0,ledger
+GL50169,2026-03-08,Client Refunds,2604.21,TXN-2026-1170,,0,ledger
+GL50055,2026-03-03,Utilities & Facilities,13675.91,TXN-2026-1056,,0,ledger
+GL50015,2026-03-04,Utilities & Facilities,15753.85,TXN-2026-1016,,0,ledger
+GL50020,2026-03-09,Client Refunds,3381.12,TXN-2026-1021,,0,ledger
+GL50116,2026-03-13,Office Supplies,124.95,TXN-2026-1117,,0,ledger
+GL50190,2026-03-04,Client Refunds,607.87,TXN-2026-1191,,0,ledger
+GL50094,2026-03-14,Vendor Payments,39226.65,TXN-2026-1095,,0,ledger
+GL50098,2026-03-24,Vendor Payments,36492.42,TXN-2026-1099,,0,ledger
+GL50133,2026-03-19,Office Supplies,2064.83,TXN-2026-1134,,0,ledger
+GL50059,2026-03-28,Vendor Payments,36127.71,TXN-2026-1060,,0,ledger
+GL50167,2026-03-16,Office Supplies,1562.9,TXN-2026-1168,,0,ledger
+GL50051,2026-03-22,Travel & Entertainment (T&E),5022.48,TXN-2026-1052,,0,ledger
+GL50138,2026-03-09,Vendor Payments,16812.04,TXN-2026-1139,,0,ledger
+GL50194,2026-03-09,Office Supplies,1556.65,TXN-2026-1195,,0,ledger
+GL50022,2026-03-08,Payroll,9068.23,TXN-2026-1023,,0,ledger
+GL50179,2026-03-10,Utilities & Facilities,10028.97,TXN-2026-1180,,0,ledger
+GL50156,2026-03-26,Vendor Payments,35494.45,TXN-2026-1157,,0,ledger
+GL50086,2026-03-15,Vendor Payments,5336.18,TXN-2026-1087,,0,ledger
+GL50016,2026-03-31,Vendor Payments,1545.04,TXN-2026-1017,,0,ledger
+GL50012,2026-03-18,Utilities & Facilities,18422.88,TXN-2026-1013,,0,ledger
+GL50152,2026-03-21,Vendor Payments,29697.39,TXN-2026-1153,,0,ledger
+GL50018,2026-03-13,Utilities & Facilities,18148.43,TXN-2026-1019,,0,ledger
+GL50188,2026-03-17,Vendor Payments,4902.16,TXN-2026-1189,,0,ledger
+GL50115,2026-03-18,Utilities & Facilities,2645.62,TXN-2026-1116,,0,ledger
+GL50111,2026-03-06,Client Refunds,5180.54,TXN-2026-1112,,0,ledger
+GL50057,2026-03-24,Travel & Entertainment (T&E),440.91,TXN-2026-1058,,0,ledger
+GL50108,2026-03-23,Client Refunds,4380.78,TXN-2026-1109,,1,ledger
+GL50081,2026-03-02,Office Supplies,1647.12,TXN-2026-1082,,0,ledger
+GL50145,2026-03-17,Office Supplies,2177.94,TXN-2026-1146,,0,ledger
+GL50177,2026-03-06,Utilities & Facilities,15916.54,TXN-2026-1178,,0,ledger
+GL50072,2026-03-22,Utilities & Facilities,5085.73,TXN-2026-1073,,0,ledger
+GL50143,2026-03-22,Office Supplies,2009.1,TXN-2026-1144,,0,ledger
+GL50039,2026-03-31,Client Refunds,3877.87,TXN-2026-1040,,0,ledger
+GL50042,2026-03-24,Payroll,9048.01,TXN-2026-1043,,0,ledger
+GL50014,2026-03-10,Office Supplies,129.62,TXN-2026-1015,,0,ledger
+GL50093,2026-03-28,Utilities & Facilities,14775.59,TXN-2026-1094,,0,ledger
+GL50125,2026-03-05,Payroll,5086.25,TXN-2026-1126,,0,ledger
+GL50025,2026-03-24,Payroll,9587.03,TXN-2026-1026,,0,ledger
+GL50175,2026-03-20,Office Supplies,1624.12,TXN-2026-1176,,0,ledger
+GL50181,2026-03-30,Office Supplies,723.46,TXN-2026-1182,,0,ledger
+GL50011,2026-03-03,Client Refunds,4546.95,TXN-2026-1012,,0,ledger
+GL50085,2026-03-26,Payroll,3589.62,TXN-2026-1086,,0,ledger
+GL50071,2026-03-16,Utilities & Facilities,16561.91,TXN-2026-1072,,0,ledger
+GL50050,2026-03-03,Payroll,6205.8,TXN-2026-1051,,0,ledger
+GL50193,2026-03-05,Utilities & Facilities,12555.25,TXN-2026-1194,,0,ledger
+GL50043,2026-03-27,Utilities & Facilities,16796.35,TXN-2026-1044,,0,ledger
+GL50128,2026-03-20,Office Supplies,646.3,TXN-2026-1129,,0,ledger
+GL50095,2026-03-15,Payroll,6964.35,TXN-2026-1096,,0,ledger
+GL50178,2026-03-20,Office Supplies,197.0,TXN-2026-1179,,0,ledger
+GL50147,2026-03-27,Payroll,4511.63,TXN-2026-1148,,0,ledger
+GL50166,2026-03-06,Office Supplies,1307.41,TXN-2026-1167,,0,ledger
+GL50153,2026-03-14,Payroll,6967.79,TXN-2026-1154,,0,ledger
+GL50074,2026-03-30,Office Supplies,800.58,TXN-2026-1075,,0,ledger
+GL59004,2026-03-21,Utilities & Facilities,7209.76,TXN-2026-9504,,0,ledger
+GL50183,2026-03-06,Client Refunds,4077.24,TXN-2026-1184,,0,ledger
+GL50002,2026-03-26,Payroll,7448.84,TXN-2026-1003,,0,ledger
+GL50117,2026-03-30,Office Supplies,997.37,TXN-2026-1118,,0,ledger
+GL50029,2026-03-28,Utilities & Facilities,11376.13,TXN-2026-1030,,0,ledger
+GL50075,2026-03-16,Payroll,6111.18,TXN-2026-1076,,0,ledger
+GL50060,2026-03-19,Utilities & Facilities,860.13,TXN-2026-1061,,0,ledger
+GL50121,2026-03-14,Travel & Entertainment (T&E),6140.45,TXN-2026-1122,,0,ledger
+GL50096,2026-03-13,Vendor Payments,23483.04,TXN-2026-1097,,0,ledger
+GL50003,2026-03-26,Office Supplies,495.65,TXN-2026-1004,,0,ledger
+GL50113,2026-03-28,Travel & Entertainment (T&E),1084.36,TXN-2026-1114,,0,ledger
+GL50031,2026-03-25,Vendor Payments,25965.21,TXN-2026-1032,,0,ledger
+GL50118,2026-03-03,Utilities & Facilities,12968.66,TXN-2026-1119,,0,ledger
+GL50100,2026-03-18,Travel & Entertainment (T&E),6645.26,TXN-2026-1101,,0,ledger
+GL50027,2026-03-01,Payroll,5439.3,TXN-2026-1028,,0,ledger
+GL50035,2026-03-05,Office Supplies,2087.67,TXN-2026-1036,,0,ledger
+GL50171,2026-03-04,Vendor Payments,11489.65,TXN-2026-1172,,0,ledger
+GL50092,2026-03-20,Office Supplies,2392.53,TXN-2026-1093,,0,ledger
+GL50017,2026-03-07,Payroll,10894.45,TXN-2026-1018,,0,ledger
+GL50173,2026-03-19,Office Supplies,2040.54,TXN-2026-1174,,0,ledger
+GL50078,2026-03-27,Payroll,6636.07,TXN-2026-1079,,0,ledger
+GL50142,2026-03-04,Travel & Entertainment (T&E),4834.86,TXN-2026-1143,,0,ledger
+GL50019,2026-03-03,Utilities & Facilities,10735.73,TXN-2026-1020,,0,ledger
+GL50103,2026-03-18,Travel & Entertainment (T&E),2949.53,TXN-2026-1104,,0,ledger
+GL50154,2026-03-13,Travel & Entertainment (T&E),6280.0,TXN-2026-1155,,0,ledger
+GL50080,2026-03-03,Travel & Entertainment (T&E),5660.18,TXN-2026-1081,,0,ledger
+GL50079,2026-03-16,Office Supplies,1632.82,TXN-2026-1080,,0,ledger
+GL50108-DUP,2026-03-23,Client Refunds,4380.78,TXN-2026-1109,,1,ledger
+GL50126,2026-03-11,Travel & Entertainment (T&E),4960.58,TXN-2026-1127,,0,ledger
+GL50134,2026-03-21,Client Refunds,7965.72,TXN-2026-1135,,0,ledger
+GL50105,2026-03-26,Utilities & Facilities,1228.37,TXN-2026-1106,,0,ledger
+GL50170,2026-03-02,Office Supplies,1841.45,TXN-2026-1171,,0,ledger
+GL50009,2026-03-19,Utilities & Facilities,15679.45,TXN-2026-1010,,0,ledger
+GL50053,2026-03-16,Vendor Payments,38305.24,TXN-2026-1054,,0,ledger
+GL50112,2026-03-10,Travel & Entertainment (T&E),4612.49,TXN-2026-1113,,0,ledger
+GL50023,2026-03-15,Vendor Payments,33647.44,TXN-2026-1024,,0,ledger
+GL50049,2026-03-10,Payroll,6260.92,TXN-2026-1050,,0,ledger
+GL59000,2026-03-09,Client Refunds,3896.42,TXN-2026-9500,,0,ledger
+GL50048,2026-03-15,Utilities & Facilities,5058.25,TXN-2026-1049,,0,ledger
+GL50004,2026-03-05,Travel & Entertainment (T&E),748.41,TXN-2026-1005,,0,ledger
+GL50077,2026-03-04,Payroll,6940.39,TXN-2026-1078,,0,ledger
+GL50129,2026-03-17,Client Refunds,8626.12,TXN-2026-1130,,0,ledger
+GL50139,2026-03-18,Utilities & Facilities,14739.85,TXN-2026-1140,,0,ledger
+GL50150,2026-03-13,Travel & Entertainment (T&E),3252.62,TXN-2026-1151,,0,ledger
+GL50180,2026-03-17,Travel & Entertainment (T&E),2046.67,TXN-2026-1181,,0,ledger
+GL50119,2026-03-15,Office Supplies,1028.23,TXN-2026-1120,,0,ledger
+GL50122,2026-03-11,Office Supplies,314.16,TXN-2026-1123,,0,ledger
+GL50024,2026-03-18,Client Refunds,1943.57,TXN-2026-1025,,0,ledger
+GL50135,2026-03-20,Travel & Entertainment (T&E),2241.25,TXN-2026-1136,,0,ledger
+GL50157,2026-03-20,Office Supplies,506.82,TXN-2026-1158,,0,ledger
+GL50069,2026-03-22,Payroll,8277.59,TXN-2026-1070,,0,ledger
+GL50090,2026-03-23,Office Supplies,144.65,TXN-2026-1091,,0,ledger
+GL50021,2026-03-01,Travel & Entertainment (T&E),6560.93,TXN-2026-1022,,0,ledger
+GL50032,2026-03-03,Utilities & Facilities,1929.63,TXN-2026-1033,,0,ledger
+GL50187,2026-03-16,Client Refunds,2548.93,TXN-2026-1188,,0,ledger
+GL50052,2026-03-31,Office Supplies,388.41,TXN-2026-1053,,0,ledger
+GL50000,2026-03-28,Utilities & Facilities,10619.93,TXN-2026-1001,,0,ledger
+GL50045,2026-03-08,Payroll,7178.19,TXN-2026-1046,,0,ledger
+GL50146,2026-03-07,Payroll,4731.65,TXN-2026-1147,,0,ledger
+GL50038,2026-03-21,Client Refunds,9223.12,TXN-2026-1039,,0,ledger
+GL50013,2026-03-09,Client Refunds,3171.88,TXN-2026-1014,,0,ledger
+GL50136,2026-03-25,Payroll,11486.34,TXN-2026-1137,,0,ledger
+GL50196,2026-03-24,Travel & Entertainment (T&E),1002.64,TXN-2026-1197,,0,ledger
+GL50068,2026-03-29,Travel & Entertainment (T&E),220.25,TXN-2026-1069,,0,ledger
+GL50158,2026-03-09,Travel & Entertainment (T&E),6209.7,TXN-2026-1159,,0,ledger
+GL50189,2026-03-31,Payroll,9978.58,TXN-2026-1190,,0,ledger
+GL50163,2026-03-21,Travel & Entertainment (T&E),6152.5,TXN-2026-1164,,0,ledger
+GL50033,2026-03-21,Office Supplies,628.65,TXN-2026-1034,,0,ledger
+GL50132,2026-03-07,Client Refunds,5246.71,TXN-2026-1133,,0,ledger
+GL50066,2026-03-03,Office Supplies,1185.44,TXN-2026-1067,,1,ledger
+GL50037,2026-03-08,Office Supplies,1757.41,TXN-2026-1038,,0,ledger
+GL50082,2026-03-12,Office Supplies,783.13,TXN-2026-1083,,0,ledger
+GL50197,2026-03-17,Vendor Payments,37584.59,TXN-2026-1198,,0,ledger
+GL59006,2026-03-18,Vendor Payments,4266.33,TXN-2026-9506,,0,ledger
+GL50106,2026-03-22,Travel & Entertainment (T&E),5388.51,TXN-2026-1107,,0,ledger
+GL50040,2026-03-03,Office Supplies,1046.21,TXN-2026-1041,,0,ledger
+GL50155,2026-03-17,Vendor Payments,33455.17,TXN-2026-1156,,0,ledger
+GL50107,2026-03-05,Utilities & Facilities,18496.85,TXN-2026-1108,,0,ledger
+GL50182,2026-03-01,Vendor Payments,32637.88,TXN-2026-1183,,0,ledger
+GL50063,2026-03-24,Utilities & Facilities,6509.68,TXN-2026-1064,,0,ledger
+GL59001,2026-03-12,Payroll,4473.77,TXN-2026-9501,,0,ledger

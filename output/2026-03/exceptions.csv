@@ -1,0 +1,37 @@
+reference,bank_id,ledger_id,bank_date,ledger_date,bank_amount,ledger_amount,counterparty,bank_category,gl_category,amount_diff,date_diff_days,bank_dup_flag,ledger_dup_flag,exception_type,priority,issue_class
+TXN-2026-9505,,GL59005,,2026-03-15,,36863.58,,,Vendor Payments,-36863.58,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9005,BNK49005,,2026-03-26,,19256.79,,Pinnacle Freight Systems,Vendor Payments,,19256.79,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9503,,GL59003,,2026-03-27,,9033.59,,,Client Refunds,-9033.59,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9504,,GL59004,,2026-03-21,,7209.76,,,Utilities & Facilities,-7209.76,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9004,BNK49004,,2026-03-11,,5101.82,,Franklin & Cole Legal Services,Travel & Entertainment (T&E),,5101.82,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9000,BNK49000,,2026-03-20,,5066.62,,Crestwood Consulting Group,Vendor Payments,,5066.62,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9501,,GL59001,,2026-03-12,,4473.77,,,Payroll,-4473.77,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9506,,GL59006,,2026-03-18,,4266.33,,,Vendor Payments,-4266.33,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9500,,GL59000,,2026-03-09,,3896.42,,,Client Refunds,-3896.42,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-9003,BNK49003,,2026-03-16,,2501.53,,Franklin & Cole Legal Services,Travel & Entertainment (T&E),,2501.53,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9002,BNK49002,,2026-03-06,,2392.42,,Coastal Express Couriers,Client Refunds,,2392.42,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9001,BNK49001,,2026-03-09,,1828.54,,Vertex Office Solutions,Office Supplies,,1828.54,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9006,BNK49006,,2026-03-27,,1099.75,,Harborview Facility Management,Office Supplies,,1099.75,,0,0,Missing in Ledger,High,Reconciliation Break
+TXN-2026-9502,,GL59002,,2026-03-11,,740.67,,,Office Supplies,-740.67,,0,0,Missing in Bank,High,Reconciliation Break
+TXN-2026-1070,BNK40069-DUP,GL50069,2026-03-22,2026-03-22,8277.59,8277.59,EMP-10017,Payroll,Payroll,0.0,0.0,1,0,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1003,BNK40002-DUP,GL50002,2026-03-26,2026-03-26,7448.84,7448.84,EMP-10021,Payroll,Payroll,0.0,0.0,1,0,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1070,BNK40069,GL50069,2026-03-22,2026-03-22,8277.59,8277.59,EMP-10017,Payroll,Payroll,0.0,0.0,1,0,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1067,BNK40066,GL50066,2026-03-03,2026-03-03,1185.44,1185.44,Cascade IT Partners,Office Supplies,Office Supplies,0.0,0.0,0,1,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1067,BNK40066,GL50066-DUP,2026-03-03,2026-03-03,1185.44,1185.44,Cascade IT Partners,Office Supplies,Office Supplies,0.0,0.0,0,1,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1109,BNK40108,GL50108,2026-03-23,2026-03-23,4380.78,4380.78,Franklin & Cole Legal Services,Client Refunds,Client Refunds,0.0,0.0,0,1,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1109,BNK40108,GL50108-DUP,2026-03-23,2026-03-23,4380.78,4380.78,Franklin & Cole Legal Services,Client Refunds,Client Refunds,0.0,0.0,0,1,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1003,BNK40002,GL50002,2026-03-26,2026-03-26,7448.84,7448.84,EMP-10021,Payroll,Payroll,0.0,0.0,1,0,Duplicate Reference,High,Reconciliation Break
+TXN-2026-1072,BNK40071,GL50071,2026-03-16,2026-03-16,16623.66,16561.91,Ashford Catering Co.,Utilities & Facilities,Utilities & Facilities,61.75,0.0,0,0,Amount Mismatch,Medium,Reconciliation Break
+TXN-2026-1062,BNK40061,GL50061,2026-03-19,2026-03-19,777.8,822.8,Vertex Office Solutions,Utilities & Facilities,Utilities & Facilities,-45.0,0.0,0,0,Amount Mismatch,Medium,Reconciliation Break
+TXN-2026-1049,BNK40048,GL50048,2026-03-15,2026-03-15,5013.25,5058.25,Crestwood Consulting Group,Utilities & Facilities,Utilities & Facilities,-45.0,0.0,0,0,Amount Mismatch,Medium,Reconciliation Break
+TXN-2026-1163,BNK40162,GL50162,2026-03-10,2026-03-10,3252.63,3265.13,Meridian Logistics Inc.,Travel & Entertainment (T&E),Travel & Entertainment (T&E),-12.5,0.0,0,0,Amount Mismatch,Medium,Reconciliation Break
+TXN-2026-1193,BNK40192,GL50192,2026-03-17,2026-03-17,1162.19,1174.69,Ridgeline Realty Group,Travel & Entertainment (T&E),Travel & Entertainment (T&E),-12.5,0.0,0,0,Amount Mismatch,Medium,Reconciliation Break
+TXN-2026-1194,BNK40193,GL50193,2026-03-05,2026-03-05,12555.25,12555.25,Lakeshore Travel Partners,UNCATEGORISED,Utilities & Facilities,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1056,BNK40055,GL50055,2026-03-03,2026-03-03,13675.91,13675.91,Ashford Catering Co.,UNCATEGORISED,Utilities & Facilities,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1033,BNK40032,GL50032,2026-03-03,2026-03-03,1929.63,1929.63,Harborview Facility Management,UNCATEGORISED,Utilities & Facilities,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1148,BNK40147,GL50147,2026-03-27,2026-03-27,4511.63,4511.63,EMP-10010,UNCATEGORISED,Payroll,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1010,BNK40009,GL50009,2026-03-19,2026-03-19,15679.45,15679.45,Orion Data Systems,UNCATEGORISED,Utilities & Facilities,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1171,BNK40170,GL50170,2026-03-02,2026-03-02,1841.45,1841.45,Bluepoint Energy Corp,UNCATEGORISED,Office Supplies,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1102,BNK40101,GL50101,2026-03-30,2026-03-30,4925.08,4925.08,Meridian Logistics Inc.,UNCATEGORISED,Travel & Entertainment (T&E),0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1079,BNK40078,GL50078,2026-03-27,2026-03-27,6636.07,6636.07,EMP-10021,UNCATEGORISED,Payroll,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
+TXN-2026-1125,BNK40124,GL50124,2026-03-25,2026-03-25,9580.07,9580.07,Crestwood Consulting Group,UNCATEGORISED,Client Refunds,0.0,0.0,0,0,Needs Review - Uncategorised,Low,Data Quality
