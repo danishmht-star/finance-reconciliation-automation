@@ -60,6 +60,8 @@ partial report. One config line, re-run, done.
 | 2026-03 | 218 | 182 | 27 | 12.39% | 9 | USD 103,908.34 |
 | 2026-04 | 165 | 149 | 16 | 9.70% | 0 | USD 46,869.76 |
 
+*Note: the 2026-04 period uses synthetic data generated to test the pipeline against a different data shape and date format. Only 2026-03 uses the supplied source files.*
+
 Reconciliation breaks and data-quality flags are reported **separately**.
 Combining them inflates the headline rate — March reads 16.51% combined but
 the true break rate is 12.39%. Both figures are published rather than
